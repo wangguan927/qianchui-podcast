@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+  <channel>
+    <title>千锤百炼</title>
+    <link>https://wangguan927.github.io/qianchui-podcast/</link>
+    <language>zh-cn</language>
+    <description>大锤说书。每期聊一本书，把书里那些绕来绕去的道理，翻译成人话。</description>
+    <itunes:author>大锤</itunes:author>
+    <itunes:summary>大锤说书。每期聊一本书，把书里那些绕来绕去的道理，翻译成人话。</itunes:summary>
+    <itunes:type>episodic</itunes:type>
+    <itunes:owner>
+      <itunes:name>大锤</itunes:name>
+      <itunes:email>wangguan927@users.noreply.github.com</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://wangguan927.github.io/qianchui-podcast/cover.jpg"/>
+    <itunes:category text="Society &amp; Culture">
+      <itunes:category text="Books"/>
+    </itunes:category>
+    <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>做个复杂的现代人：智识分子</title>
+      <description>一小时说透万维钢的《智识分子》。从烧水、开店讲到教育甄别、4S 店报价、敌意歧视与自利性歧视，再到理性选民和两种小故事，最后收在三个能马上用的思维工具。</description>
+      <enclosure url="https://wangguan927.github.io/qianchui-podcast/ep01-zhishifenzi.mp3" length="88521571" type="audio/mpeg"/>
+      <guid isPermaLink="false">qianchui-ep01</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+      <itunes:duration>3681</itunes:duration>
+      <itunes:episode>1</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
